@@ -22,7 +22,7 @@ To open a `.graphml` file by double-clicking it, choose Graph Builder as its def
 
 **File → Open** also imports graph6, sparse6, and digraph6 files (`.g6`, `.s6`, `.d6` and their long extensions), including loops and parallel edges where supported by the format. For files containing several graphs, choose the graph to open. Imported graphs receive an initial drawing and save as new GraphML documents, preserving the source file.
 
-These builds are currently unsigned. Your operating system may ask you to confirm that you trust the downloaded app. On macOS, use **Open** from the app's context menu if a normal double-click is blocked. On Windows, use **More info → Run anyway** only if the publisher and download are the ones you expected. On its first launch, the app offers a skippable, action-driven tour that starts with an almost-complete M₂(C₅) graph. Later launches start with a new untitled graph. The tour can be replayed from the **?** guide. Replaying asks before replacing a nonempty graph.
+These builds are currently unsigned. Your operating system may ask you to confirm that you trust the downloaded app. On macOS, use **Open** from the app's context menu if a normal double-click is blocked, then go to System Settings/Privacy & Security/open anyway. On Windows, use **More info → Run anyway** only if the publisher and download are the ones you expected. On its first launch, the app offers a skippable, action-driven tour that starts with an almost-complete M₂(C₅) graph. Later launches start with a new untitled graph. The tour can be replayed from the **?** guide. Replaying asks before replacing a nonempty graph.
 
 The release archives are made on their own operating systems. [Build instructions](BUILDING.md) explain how to reproduce them.
 
@@ -87,7 +87,8 @@ py -3 -m pip install --user -e .
 py -3 graph_builder.py
 ```
 
-Replace the path in the `cd` command with the location where you extracted or cloned the source. This installs Graph Builder for your normal Python user account, so scripts run with that Python can import `graph_builder` from any folder. If your Python installation refuses direct installs, use a virtual environment instead. Installing the downloadable app does not install the Python library.
+Replace the path in the `cd` command with the location where you extracted or cloned the source. This installs Graph Builder for your normal Python user account, so scripts run with that Python can import `graph_builder` from any folder. 
+If your Python installation refuses direct installs, use a virtual environment instead, or install each dependencies : networkx, pyside6.qtwidgets and ortools. Installing the downloadable app does not install the Python library.
 
 The project stays in place, so editing its Python files changes the app. Add
 `--graph path/to/drawing.graphml` to the launch command to open a specific file.
